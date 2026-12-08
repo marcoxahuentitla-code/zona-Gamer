@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clasificación ESRB | Zona Gamer</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16x16.png">
+</head>
+<body class="tema-seccion-clasificacion">
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">ZONA<span>GAMER</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="clasificacion.html" class="activo">Clasificación</a></li>
+                <li><a href="consolas.html">Consolas</a></li>
+                <li><a href="generos.html">Géneros</a></li>
+                <li><a href="esports.html">eSports</a></li>
+                <li><a href="cultura-gamer.html">Cultura Gamer</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <h1 class="titulo-animado">Clasificación por Edad (ESRB)</h1>
+        <p style="margin-bottom: 1.5rem; color: #b4c2d6;">Consulta qué indica cada categoría de clasificación antes de iniciar un videojuego.</p>
+        <div class="filtros">
+            <button class="btn-filtro activo" onclick="filtrarTarjetas('todas', this)">Todas</button>
+            <button class="btn-filtro" onclick="filtrarTarjetas('E', this)">E / E10+</button>
+            <button class="btn-filtro" onclick="filtrarTarjetas('T', this)">T (+13)</button>
+            <button class="btn-filtro" onclick="filtrarTarjetas('M', this)">M (+17)</button>
+        </div>
+        <div class="grid-4" id="grid-contenido">
+            <div class="card-enlace" data-cat="E">
+                <h3>E · Everyone (Para Todos)</h3>
+                <p>Apto para todas las edades. Ejemplos: Mario Kart 8, EA Sports FC y Rocket League.</p>
+            </div>
+            <div class="card-enlace" data-cat="E">
+                <h3>E10+ (Mayores de 10 Años)</h3>
+                <p>Puede incluir algo de fantasía o acción ligera. Ejemplos: Minecraft y Super Smash Bros.</p>
+            </div>
+            <div class="card-enlace" data-cat="T">
+                <h3>T · Teen (Adolescentes +13)</h3>
+                <p>Violencia moderada o humor sugerente. Ejemplos: Fortnite, Street Fighter y Clash Royale.</p>
+            </div>
+            <div class="card-enlace" data-cat="M">
+                <h3>M · Mature (Maduro +17)</h3>
+                <p>Contenido intenso para mayores de 17 años. Ejemplos: Grand Theft Auto V, Call of Duty y Resident Evil.</p>
+            </div>        </div>
+        <a href="index.html" class="btn-volver">&larr; Volver al Inicio</a>
+    </main>
+
+    <footer id="redes">
+        <p><strong>Comunidades y Canales de Videojuegos</strong></p>
+        <div class="redes-sociales">
+            <a href="https://www.facebook.com/groups/videojuegosmexico" target="_blank" rel="noopener noreferrer" class="red-link">Facebook · Gamers México</a>
+            <a href="https://www.youtube.com/@IGN" target="_blank" rel="noopener noreferrer" class="red-link">YouTube · IGN Gaming</a>
+            <a href="https://www.instagram.com/playstation/" target="_blank" rel="noopener noreferrer" class="red-link">Instagram · PlayStation</a>
+            <a href="https://x.com/Xbox" target="_blank" rel="noopener noreferrer" class="red-link">X · Xbox</a>
+            <a href="https://www.twitch.tv/directory/all" target="_blank" rel="noopener noreferrer" class="red-link">Twitch · Gaming en Vivo</a>
+        </div>
+        <div class="creditos-pie">
+            <p><strong>Marco Antonio Xahuentitla Palacios</strong> · Curso: <strong>Computación II</strong></p>
+            <p>Correo institucional: <a href="mailto:marco.xahuentitla@estudiantxs.uacm.edu.mx" style="color:#00f2fe; text-decoration:none;">marco.xahuentitla@estudiantxs.uacm.edu.mx</a></p>
+            <p>&copy; 2026 Zona Gamer. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

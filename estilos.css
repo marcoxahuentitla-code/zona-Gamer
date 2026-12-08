@@ -1,0 +1,890 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #070b14 0%, #101a30 50%, #070b14 100%);
+    color: #e6edf3;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    background: rgba(11, 15, 25, 0.96);
+    padding: 1rem 5%;
+    border-bottom: 2px solid #00f2fe;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    background: linear-gradient(90deg, #00f2fe, #ff007f);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    align-items: center;
+}
+
+.nav-links a {
+    color: #c9d1d9;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.45rem 0.85rem;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.activo {
+    background: linear-gradient(90deg, #00f2fe, #4facfe);
+    color: #070b14;
+    font-weight: bold;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #131b2e;
+    border: 1px solid #2d3b55;
+    border-radius: 8px;
+    min-width: 235px;
+    list-style: none;
+    padding: 0.4rem 0;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.65);
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 0.6rem 1rem;
+    border-radius: 0;
+}
+
+.hero {
+    text-align: center;
+    padding: 4rem 1.5rem;
+    background: linear-gradient(180deg, rgba(0, 242, 254, 0.14) 0%, rgba(255, 0, 127, 0.08) 100%);
+    border-bottom: 1px solid #243047;
+}
+
+.titulo-animado {
+    font-size: 2.5rem;
+    background: linear-gradient(90deg, #00f2fe, #ff007f, #4facfe, #00f2fe);
+    background-size: 250% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: brillar 4s linear infinite;
+    margin-bottom: 0.8rem;
+}
+
+@keyframes brillar {
+    to { background-position: 250% center; }
+}
+
+.hero p {
+    color: #a4b1c6;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.contenedor {
+    max-width: 1120px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+}
+
+.seccion-titulo {
+    color: #00f2fe;
+    margin-bottom: 1.1rem;
+    font-size: 1.55rem;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.card-enlace {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: linear-gradient(145deg, #121a2b, #19243b);
+    border: 1px solid #283652;
+    border-top: 3px solid #ff007f;
+    border-radius: 10px;
+    padding: 1.5rem;
+    transition: transform 0.25s, border-color 0.25s;
+}
+
+.card-enlace:hover {
+    transform: translateY(-6px);
+    border-color: #00f2fe;
+}
+
+.card-enlace h3 {
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.card-enlace p {
+    color: #a4b1c6;
+    font-size: 0.95rem;
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.galeria-item {
+    background: #121a2b;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #283652;
+    text-align: center;
+}
+
+.galeria-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+.galeria-item span {
+    display: block;
+    padding: 0.55rem;
+    font-size: 0.88rem;
+    color: #d0d9e6;
+}
+
+.galeria-item-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.25s, border-color 0.25s;
+}
+
+.galeria-item-link:hover {
+    transform: translateY(-5px);
+    border-color: #00f2fe;
+}
+
+.galeria-ver-mas {
+    display: inline-block;
+    margin-bottom: 0.7rem;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #00f2fe;
+}
+
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.video-box {
+    background: #121a2b;
+    padding: 1.1rem;
+    border-radius: 10px;
+    border: 1px solid #283652;
+}
+
+.video-box h4 {
+    margin-bottom: 0.8rem;
+    color: #00f2fe;
+}
+
+.video-box iframe, .video-box video {
+    width: 100%;
+    height: 235px;
+    border-radius: 6px;
+    border: none;
+    background: #090e18;
+}
+
+.video-fallback {
+    margin-top: 0.75rem;
+    padding: 0.75rem;
+    background: #0d1424;
+    border: 1px dashed #33486e;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    color: #b4c2d6;
+}
+
+.video-fallback a {
+    color: #00f2fe;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin-bottom: 1.5rem;
+}
+
+.btn-filtro {
+    background: #162036;
+    color: #e6edf3;
+    border: 1px solid #2d3e61;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-filtro:hover, .btn-filtro.activo {
+    background: linear-gradient(90deg, #00f2fe, #4facfe);
+    color: #070b14;
+    font-weight: bold;
+}
+
+.btn-volver {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.7rem 1.4rem;
+    background: linear-gradient(90deg, #00f2fe, #4facfe);
+    color: #070b14;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+footer {
+    background: #090d17;
+    border-top: 2px solid #00f2fe;
+    padding: 2.2rem 1rem;
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    margin: 1rem 0 1.5rem;
+}
+
+.red-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: #121a2b;
+    color: #e6edf3;
+    text-decoration: none;
+    padding: 0.55rem 1rem;
+    border-radius: 25px;
+    border: 1px solid #283652;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.red-link:hover {
+    background: linear-gradient(90deg, #00f2fe, #ff007f);
+    color: #070b14;
+    font-weight: bold;
+}
+
+.creditos-pie {
+    color: #9ba8bd;
+    font-size: 0.92rem;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   FONDO ANIMADO DE DESTELLOS CAYENDO
+   ========================================================= */
+.fondo-copos {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+header, .hero, main, footer {
+    position: relative;
+    z-index: 1;
+}
+
+.destello {
+    position: absolute;
+    top: -30px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #ffffff 0%, rgba(0, 242, 254, 0.9) 45%, rgba(0, 242, 254, 0) 75%);
+    box-shadow: 0 0 10px #00f2fe, 0 0 20px rgba(0, 242, 254, 0.75);
+    opacity: 0;
+    animation-name: caerDestello;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+.destello::before,
+.destello::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background: linear-gradient(90deg, transparent, #ffffff, transparent);
+    transform: translate(-50%, -50%);
+    border-radius: 999px;
+}
+
+.destello::before {
+    width: 240%;
+    height: 2px;
+}
+
+.destello::after {
+    width: 2px;
+    height: 240%;
+    background: linear-gradient(180deg, transparent, #ffffff, transparent);
+}
+
+.destello.rosa {
+    background: radial-gradient(circle, #ffffff 0%, rgba(255, 0, 127, 0.9) 45%, rgba(255, 0, 127, 0) 75%);
+    box-shadow: 0 0 10px #ff007f, 0 0 20px rgba(255, 0, 127, 0.75);
+}
+
+.destello.dorado {
+    background: radial-gradient(circle, #ffffff 0%, rgba(255, 215, 0, 0.92) 45%, rgba(255, 215, 0, 0) 75%);
+    box-shadow: 0 0 10px #ffd700, 0 0 22px rgba(255, 215, 0, 0.75);
+}
+
+@keyframes caerDestello {
+    0% {
+        transform: translate3d(0, -30px, 0) scale(0.6) rotate(0deg);
+        opacity: 0;
+    }
+    12% {
+        opacity: 0.95;
+    }
+    35% {
+        transform: translate3d(18px, 35vh, 0) scale(1.15) rotate(120deg);
+        opacity: 0.45;
+    }
+    60% {
+        transform: translate3d(-15px, 62vh, 0) scale(1.25) rotate(240deg);
+        opacity: 1;
+    }
+    88% {
+        opacity: 0.85;
+    }
+    100% {
+        transform: translate3d(12px, 106vh, 0) scale(0.7) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* =========================================================
+   COLOR ESPECIAL EXCLUSIVO PARA APARTADO "CULTURA GAMER"
+   ========================================================= */
+/* Tarjeta de Cultura Gamer en la galería del inicio */
+.galeria-cultura-especial {
+    background: linear-gradient(145deg, #24113a, #3b1759);
+    border: 2px solid #c084fc;
+    box-shadow: 0 0 18px rgba(192, 132, 252, 0.35);
+    animation: pulsoCultura 3.5s ease-in-out infinite;
+}
+
+.galeria-cultura-especial:hover {
+    transform: translateY(-6px) scale(1.02);
+    border-color: #facc15;
+    box-shadow: 0 0 26px rgba(250, 204, 21, 0.55);
+}
+
+.galeria-cultura-especial span {
+    color: #f3e8ff;
+    font-weight: bold;
+}
+
+.galeria-cultura-especial .galeria-ver-mas {
+    color: #facc15;
+}
+
+@keyframes pulsoCultura {
+    0%, 100% {
+        box-shadow: 0 0 16px rgba(192, 132, 252, 0.35);
+    }
+    50% {
+        box-shadow: 0 0 26px rgba(250, 204, 21, 0.48);
+    }
+}
+
+/* Página dedicada cultura-gamer.html con paleta exclusiva púrpura + dorado */
+body.tema-cultura-gamer {
+    background: linear-gradient(135deg, #130722 0%, #261042 50%, #12061f 100%);
+}
+
+body.tema-cultura-gamer .navbar {
+    background: rgba(20, 8, 36, 0.96);
+    border-bottom: 2px solid #c084fc;
+}
+
+body.tema-cultura-gamer .logo span {
+    background: linear-gradient(90deg, #c084fc, #facc15);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+body.tema-cultura-gamer .nav-links a:hover,
+body.tema-cultura-gamer .nav-links a.activo {
+    background: linear-gradient(90deg, #c084fc, #facc15);
+    color: #130722;
+}
+
+body.tema-cultura-gamer .titulo-animado {
+    background: linear-gradient(90deg, #c084fc, #facc15, #f472b6, #c084fc);
+    background-size: 250% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+body.tema-cultura-gamer .card-enlace {
+    background: linear-gradient(145deg, #1e0e33, #2d144d);
+    border: 1px solid #582c83;
+    border-top: 3px solid #facc15;
+}
+
+body.tema-cultura-gamer .card-enlace:hover {
+    border-color: #facc15;
+    box-shadow: 0 10px 24px rgba(192, 132, 252, 0.3);
+}
+
+body.tema-cultura-gamer .btn-volver {
+    background: linear-gradient(90deg, #c084fc, #facc15);
+    color: #130722;
+}
+
+body.tema-cultura-gamer footer {
+    background: #10051c;
+    border-top: 2px solid #c084fc;
+}
+
+body.tema-cultura-gamer .red-link {
+    background: #1e0e33;
+    border-color: #582c83;
+}
+
+body.tema-cultura-gamer .red-link:hover {
+    background: linear-gradient(90deg, #c084fc, #facc15);
+    color: #130722;
+}
+
+/* =========================================================
+   FORMULARIO DE REGISTRO Y OPINIÓN GAMER
+   ========================================================= */
+.formulario-contenedor {
+    background: linear-gradient(145deg, rgba(18, 26, 43, 0.95), rgba(25, 36, 59, 0.95));
+    border: 1px solid #283652;
+    border-top: 3px solid #00f2fe;
+    border-radius: 12px;
+    padding: 1.8rem;
+    margin-bottom: 3rem;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.formulario-intro {
+    color: #b4c2d6;
+    margin-bottom: 1.4rem;
+    font-size: 0.96rem;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.1rem;
+    margin-bottom: 1.1rem;
+}
+
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    margin-bottom: 1rem;
+}
+
+.form-grid .campo-grupo {
+    margin-bottom: 0;
+}
+
+.campo-grupo label {
+    color: #e6edf3;
+    font-weight: 600;
+    font-size: 0.92rem;
+}
+
+.campo-grupo input,
+.campo-grupo select,
+.campo-grupo textarea {
+    background: #0b1120;
+    border: 1px solid #2d3e61;
+    border-radius: 8px;
+    padding: 0.72rem 0.9rem;
+    color: #e6edf3;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.campo-grupo input:focus,
+.campo-grupo select:focus,
+.campo-grupo textarea:focus {
+    border-color: #00f2fe;
+    box-shadow: 0 0 0 3px rgba(0, 242, 254, 0.18);
+}
+
+.campo-check {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0.4rem 0 1.3rem;
+    color: #c9d1d9;
+    font-size: 0.92rem;
+}
+
+.campo-check input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #00f2fe;
+    cursor: pointer;
+}
+
+.form-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+}
+
+.btn-enviar {
+    background: linear-gradient(90deg, #00f2fe, #4facfe);
+    color: #070b14;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.96rem;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-enviar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 242, 254, 0.35);
+}
+
+.btn-limpiar {
+    background: #162036;
+    color: #c9d1d9;
+    border: 1px solid #2d3e61;
+    padding: 0.75rem 1.3rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-limpiar:hover {
+    border-color: #ff007f;
+    color: #ffffff;
+}
+
+.respuesta-formulario {
+    display: none;
+    margin-top: 1.2rem;
+    padding: 1rem 1.2rem;
+    border-radius: 8px;
+    font-size: 0.94rem;
+    line-height: 1.5;
+}
+
+.respuesta-formulario.exito {
+    display: block;
+    background: rgba(0, 242, 254, 0.12);
+    border: 1px solid #00f2fe;
+    color: #d9fcff;
+}
+
+.respuesta-formulario.error {
+    display: block;
+    background: rgba(255, 0, 127, 0.14);
+    border: 1px solid #ff007f;
+    color: #ffd6e9;
+}
+
+/* =========================================================
+   FONDOS Y ESTILOS DISTINTIVOS POR APARTADO (SECCIONES PRINCIPALES)
+   ========================================================= */
+/* 1. Clasificación ESRB -> Verde esmeralda / menta */
+.card-seccion-clasificacion {
+    background: linear-gradient(145deg, #09261e, #0f3d30);
+    border: 2px solid #2dd4bf;
+    border-top: 3px solid #34d399;
+    box-shadow: 0 0 18px rgba(45, 212, 191, 0.25);
+}
+
+.card-seccion-clasificacion:hover {
+    border-color: #6ee7b7;
+    box-shadow: 0 10px 26px rgba(52, 211, 153, 0.42);
+}
+
+body.tema-seccion-clasificacion {
+    background: linear-gradient(135deg, #051712 0%, #0b2b22 50%, #051712 100%);
+}
+
+body.tema-seccion-clasificacion .navbar {
+    background: rgba(6, 24, 19, 0.96);
+    border-bottom: 2px solid #2dd4bf;
+}
+
+body.tema-seccion-clasificacion .logo span {
+    background: linear-gradient(90deg, #2dd4bf, #6ee7b7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+body.tema-seccion-clasificacion .nav-links a:hover,
+body.tema-seccion-clasificacion .nav-links a.activo {
+    background: linear-gradient(90deg, #2dd4bf, #34d399);
+    color: #051712;
+}
+
+body.tema-seccion-clasificacion .titulo-animado {
+    background: linear-gradient(90deg, #2dd4bf, #6ee7b7, #38bdf8, #2dd4bf);
+    background-size: 250% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+body.tema-seccion-clasificacion .card-enlace {
+    background: linear-gradient(145deg, #09261e, #0f3d30);
+    border: 1px solid #1f6652;
+    border-top: 3px solid #2dd4bf;
+}
+
+body.tema-seccion-clasificacion .btn-volver,
+body.tema-seccion-clasificacion .btn-filtro:hover,
+body.tema-seccion-clasificacion .btn-filtro.activo {
+    background: linear-gradient(90deg, #2dd4bf, #34d399);
+    color: #051712;
+}
+
+body.tema-seccion-clasificacion footer {
+    background: #04120e;
+    border-top: 2px solid #2dd4bf;
+}
+
+/* 2. Tipos de Consolas -> Azul eléctrico / cobalto */
+.card-seccion-consolas {
+    background: linear-gradient(145deg, #0b1c3d, #132f66);
+    border: 2px solid #38bdf8;
+    border-top: 3px solid #60a5fa;
+    box-shadow: 0 0 18px rgba(56, 189, 248, 0.25);
+}
+
+.card-seccion-consolas:hover {
+    border-color: #93c5fd;
+    box-shadow: 0 10px 26px rgba(56, 189, 248, 0.42);
+}
+
+body.tema-seccion-consolas {
+    background: linear-gradient(135deg, #061024 0%, #0e224a 50%, #061024 100%);
+}
+
+body.tema-seccion-consolas .navbar {
+    background: rgba(7, 17, 38, 0.96);
+    border-bottom: 2px solid #38bdf8;
+}
+
+body.tema-seccion-consolas .logo span {
+    background: linear-gradient(90deg, #38bdf8, #93c5fd);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+body.tema-seccion-consolas .nav-links a:hover,
+body.tema-seccion-consolas .nav-links a.activo {
+    background: linear-gradient(90deg, #38bdf8, #60a5fa);
+    color: #061024;
+}
+
+body.tema-seccion-consolas .titulo-animado {
+    background: linear-gradient(90deg, #38bdf8, #93c5fd, #00f2fe, #38bdf8);
+    background-size: 250% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+body.tema-seccion-consolas .card-enlace {
+    background: linear-gradient(145deg, #0b1c3d, #132f66);
+    border: 1px solid #254b8f;
+    border-top: 3px solid #38bdf8;
+}
+
+body.tema-seccion-consolas .btn-volver {
+    background: linear-gradient(90deg, #38bdf8, #60a5fa);
+    color: #061024;
+}
+
+body.tema-seccion-consolas footer {
+    background: #040c1c;
+    border-top: 2px solid #38bdf8;
+}
+
+/* 3. Géneros de Videojuegos -> Ámbar / naranja cálido */
+.card-seccion-generos {
+    background: linear-gradient(145deg, #2e1608, #4d230c);
+    border: 2px solid #fb923c;
+    border-top: 3px solid #fbbf24;
+    box-shadow: 0 0 18px rgba(251, 146, 60, 0.25);
+}
+
+.card-seccion-generos:hover {
+    border-color: #fde047;
+    box-shadow: 0 10px 26px rgba(251, 146, 60, 0.42);
+}
+
+body.tema-seccion-generos {
+    background: linear-gradient(135deg, #1c0d04 0%, #361807 50%, #1c0d04 100%);
+}
+
+body.tema-seccion-generos .navbar {
+    background: rgba(28, 13, 4, 0.96);
+    border-bottom: 2px solid #fb923c;
+}
+
+body.tema-seccion-generos .logo span {
+    background: linear-gradient(90deg, #fb923c, #fbbf24);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+body.tema-seccion-generos .nav-links a:hover,
+body.tema-seccion-generos .nav-links a.activo {
+    background: linear-gradient(90deg, #fb923c, #fbbf24);
+    color: #1c0d04;
+}
+
+body.tema-seccion-generos .titulo-animado {
+    background: linear-gradient(90deg, #fb923c, #fbbf24, #f472b6, #fb923c);
+    background-size: 250% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+body.tema-seccion-generos .card-enlace {
+    background: linear-gradient(145deg, #2e1608, #4d230c);
+    border: 1px solid #7c3a14;
+    border-top: 3px solid #fb923c;
+}
+
+body.tema-seccion-generos .btn-volver {
+    background: linear-gradient(90deg, #fb923c, #fbbf24);
+    color: #1c0d04;
+}
+
+body.tema-seccion-generos footer {
+    background: #140903;
+    border-top: 2px solid #fb923c;
+}
+
+/* 4. Torneos y eSports -> Carmesí / coral neón */
+.card-seccion-esports {
+    background: linear-gradient(145deg, #330b1c, #57112e);
+    border: 2px solid #fb7185;
+    border-top: 3px solid #f43f5e;
+    box-shadow: 0 0 18px rgba(251, 113, 133, 0.25);
+}
+
+.card-seccion-esports:hover {
+    border-color: #fda4af;
+    box-shadow: 0 10px 26px rgba(244, 63, 94, 0.42);
+}
+
+body.tema-seccion-esports {
+    background: linear-gradient(135deg, #1f0510 0%, #3b0b20 50%, #1f0510 100%);
+}
+
+body.tema-seccion-esports .navbar {
+    background: rgba(31, 5, 16, 0.96);
+    border-bottom: 2px solid #fb7185;
+}
+
+body.tema-seccion-esports .logo span {
+    background: linear-gradient(90deg, #fb7185, #fda4af);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+body.tema-seccion-esports .nav-links a:hover,
+body.tema-seccion-esports .nav-links a.activo {
+    background: linear-gradient(90deg, #fb7185, #f43f5e);
+    color: #1f0510;
+}
+
+body.tema-seccion-esports .titulo-animado {
+    background: linear-gradient(90deg, #fb7185, #fda4af, #c084fc, #fb7185);
+    background-size: 250% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+body.tema-seccion-esports .card-enlace {
+    background: linear-gradient(145deg, #330b1c, #57112e);
+    border: 1px solid #881b49;
+    border-top: 3px solid #fb7185;
+}
+
+body.tema-seccion-esports .btn-volver {
+    background: linear-gradient(90deg, #fb7185, #f43f5e);
+    color: #1f0510;
+}
+
+body.tema-seccion-esports footer {
+    background: #17030b;
+    border-top: 2px solid #fb7185;
+}

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zona Gamer | Inicio</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16x16.png">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">ZONA<span>GAMER</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="activo">Inicio</a></li>
+                <li class="dropdown">
+                    <a href="#">Secciones &#9662;</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="clasificacion.html">Clasificación ESRB</a></li>
+                        <li><a href="consolas.html">Tipos de Consolas</a></li>
+                        <li><a href="generos.html">Géneros de Videojuegos</a></li>
+                        <li><a href="esports.html">Torneos y eSports</a></li>
+                        <li><a href="cultura-gamer.html">Cultura Gamer</a></li>
+                    </ul>
+                </li>
+                <li><a href="#multimedia">Videos</a></li>
+                <li><a href="#contacto-gamer">Registro / Contacto</a></li>
+                <li><a href="#redes">Comunidad</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1 class="titulo-animado">Explora el Universo de los Videojuegos</h1>
+        <p>Guía interactiva sobre clasificaciones por edad, consolas, géneros populares y competencias de videojuegos.</p>
+    </section>
+
+    <main class="contenedor">
+        <h2 class="seccion-titulo">Secciones Principales</h2>
+        <div class="grid-4">
+            <a href="clasificacion.html" class="card-enlace card-seccion-clasificacion">
+                <h3>Clasificación ESRB</h3>
+                <p>Conoce las categorías por edad (E, E10+, T, M) y el tipo de contenido de cada título.</p>
+            </a>
+            <a href="consolas.html" class="card-enlace card-seccion-consolas">
+                <h3>Tipos de Consolas</h3>
+                <p>Compara consolas de sobremesa, híbridas, portátiles, PC gaming y dispositivos móviles.</p>
+            </a>
+            <a href="generos.html" class="card-enlace card-seccion-generos">
+                <h3>Géneros de Videojuegos</h3>
+                <p>Explora géneros como acción, mundo abierto, estrategia, deportes, carreras y RPG.</p>
+            </a>
+            <a href="esports.html" class="card-enlace card-seccion-esports">
+                <h3>Torneos y eSports</h3>
+                <p>Descubre los circuitos competitivos y títulos más jugados en torneos profesionales.</p>
+            </a>
+        </div>
+
+        <h2 class="seccion-titulo">Galería de Videojuegos</h2>
+        <div class="galeria-grid">
+            <div class="galeria-item">
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600" alt="Competencia en arena de videojuegos">
+                <span>Competencia y Arena</span>
+            </div>
+            <div class="galeria-item">
+                <img src="https://images.unsplash.com/photo-1605901309584-818e25960a8f?w=600" alt="Control inalámbrico de consola">
+                <span>Controles de Consola</span>
+            </div>
+            <div class="galeria-item">
+                <img src="https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=600" alt="Juego en consola portátil">
+                <span>Modo Portátil</span>
+            </div>
+            <div class="galeria-item">
+                <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=600" alt="Escritorio y monitor de PC gamer">
+                <span>PC Gaming</span>
+            </div>
+            <a href="cultura-gamer.html" class="galeria-item galeria-item-link galeria-cultura-especial" title="Ver más sobre Cultura Gamer">
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600" alt="Cultura gamer y máquinas arcade">
+                <span>Cultura Gamer</span>
+                <small class="galeria-ver-mas">Ver más detalles &rarr;</small>
+            </a>
+        </div>
+
+        <h2 class="seccion-titulo" id="multimedia">Videos Destacados</h2>
+        <div class="videos-grid">
+            <div class="video-box">
+                <h4>Animación Generada con IA</h4>
+                <video controls loop preload="metadata" poster="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=600">
+                    <source src="assets/videos/zona_gamer.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
+                <div class="video-fallback">
+                    Reemplaza <code>assets/videos/video_ia.mp4</code> por tu clip generado con IA si deseas cambiar el video local.
+                </div>
+            </div>
+
+            <div class="video-box">
+                <h4>Historia de los Videojuegos (YouTube)</h4>
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/x24KoVNliMk"
+                    title="A brief history of video games"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+                <div class="video-fallback">
+                    Si el reproductor no carga en tu red o visor, abre el video directamente en
+                    <a href="https://www.youtube.com/watch?v=x24KoVNliMk" target="_blank" rel="noopener noreferrer">YouTube</a>.
+                </div>
+            </div>
+        </div>
+
+        <h2 class="seccion-titulo" id="contacto-gamer">Registro y Opinión Gamer</h2>
+        <div class="formulario-contenedor">
+            <p class="formulario-intro">Únete a la comunidad de Zona Gamer, comparte tu consola favorita o déjanos tu sugerencia para futuras secciones.</p>
+            <form id="form-gamer" class="form-gamer" novalidate>
+                <div class="form-grid">
+                    <div class="campo-grupo">
+                        <label for="nombre">Nombre o Gamertag *</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. MarcoGamer_MX" required>
+                    </div>
+                    <div class="campo-grupo">
+                        <label for="correo">Correo electrónico *</label>
+                        <input type="email" id="correo" name="correo" placeholder="tu.correo@ejemplo.com" required>
+                    </div>
+                    <div class="campo-grupo">
+                        <label for="plataforma">Plataforma principal *</label>
+                        <select id="plataforma" name="plataforma" required>
+                            <option value="">Selecciona una opción...</option>
+                            <option value="Consola de Sobremesa (Xbox / PlayStation)">Consola de Sobremesa (Xbox / PlayStation)</option>
+                            <option value="Consola Híbrida o Portátil (Switch / Steam Deck)">Consola Híbrida o Portátil (Switch / Steam Deck)</option>
+                            <option value="PC Gaming">PC Gaming</option>
+                            <option value="Dispositivo Móvil (Android / iOS)">Dispositivo Móvil (Android / iOS)</option>
+                        </select>
+                    </div>
+                    <div class="campo-grupo">
+                        <label for="genero">Género favorito *</label>
+                        <select id="genero" name="genero" required>
+                            <option value="">Selecciona un género...</option>
+                            <option value="Acción y Mundo Abierto">Acción y Mundo Abierto</option>
+                            <option value="Estrategia">Estrategia</option>
+                            <option value="Deportes y Carreras">Deportes y Carreras</option>
+                            <option value="Aventura y RPG">Aventura y RPG</option>
+                            <option value="eSports / Competitivo">eSports / Competitivo</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="campo-grupo">
+                    <label for="mensaje">Comentario o juego recomendado *</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos qué videojuego recomiendas o qué tema te gustaría ver en Zona Gamer..." required></textarea>
+                </div>
+                <div class="campo-check">
+                    <input type="checkbox" id="boletin" name="boletin" checked>
+                    <label for="boletin">Quiero recibir novedades de torneos, reseñas y lanzamientos.</label>
+                </div>
+                <div class="form-acciones">
+                    <button type="submit" class="btn-enviar">Enviar Registro Gamer</button>
+                    <button type="reset" class="btn-limpiar">Limpiar</button>
+                </div>
+                <div id="respuesta-formulario" class="respuesta-formulario" aria-live="polite"></div>
+            </form>
+        </div>
+    </main>
+
+    <footer id="redes">
+        <p><strong>Comunidades y Canales de Videojuegos</strong></p>
+        <div class="redes-sociales">
+            <a href="https://www.facebook.com/groups/videojuegosmexico" target="_blank" rel="noopener noreferrer" class="red-link">Facebook · Gamers México</a>
+            <a href="https://www.youtube.com/@IGN" target="_blank" rel="noopener noreferrer" class="red-link">YouTube · IGN Gaming</a>
+            <a href="https://www.instagram.com/playstation/" target="_blank" rel="noopener noreferrer" class="red-link">Instagram · PlayStation</a>
+            <a href="https://x.com/Xbox" target="_blank" rel="noopener noreferrer" class="red-link">X · Xbox</a>
+            <a href="https://www.twitch.tv/directory/all" target="_blank" rel="noopener noreferrer" class="red-link">Twitch · Gaming en Vivo</a>
+        </div>
+        <div class="creditos-pie">
+            <p><strong>Marco Antonio Xahuentitla Palacios</strong> · Curso: <strong>Computación II</strong></p>
+            <p>Correo institucional: <a href="mailto:marco.xahuentitla@estudiantxs.uacm.edu.mx" style="color:#00f2fe; text-decoration:none;">marco.xahuentitla@estudiantxs.uacm.edu.mx</a></p>
+            <p>&copy; 2026 Zona Gamer. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
